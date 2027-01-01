@@ -1,27 +1,19 @@
-# CodeNook · AI Website Consultancy (GitHub Pages)
+# CodeNook website
 
-A single‑page static site with a contact form that posts to **Formspree** (no backend needed).
+Plain static site for GitHub Pages. There is no build step.
 
-## Quick start
+- `index.html` and `pages/` hold the seven pages. URLs match the previous site.
+- `assets/site.css` holds the whole theme. Role-based colour tokens for light and dark are at the top.
+- `design/` holds the tokens, the component rules and a contrast check.
+- `AGENTS.md` tells AI coding tools how to work on the site.
+- `assets/site.js` holds the Calendly link, the Formspree form ID, the menu, the hero workspace, display settings and the video player.
+- `assets/fonts/` holds Instrument Sans, under the SIL Open Font License.
 
-1. **Create a Formspree form** at https://formspree.io/ and copy your **Form ID** (looks like `abcdwxyz`).
-2. Open `index.html` and replace:
-   ```js
-   const FORMSPREE_ID = "YOUR_FORM_ID";
-   ```
-   with your ID.
-3. Commit & push this folder to a GitHub repo.
-4. In the repo: **Settings → Pages → Deploy from branch → `main` / root**.
-5. Wait 1–2 minutes. Your site will be live at `https://<username>.github.io/<repo>/`.
+The header and footer are repeated in each page, so change them in all seven.
 
-## Customizing
+## Logo files
 
-- **Logo:** Replace `assets/logo.png` with your own (same filename).
-- **Colors/Fonts:** The page uses Tailwind via CDN. Adjust classes right in `index.html`.
-- **Analytics:** You can drop any analytics script into `<head>`.
-- **Alt contact methods:** If you prefer EmailJS or Netlify Forms, swap the form section accordingly.
-
-
-## Notes
-- Form has a hidden honeypot field to mitigate spam.
-- All assets are static and GitHub Pages‑friendly.
+- `logo-horizontal.svg` for light backgrounds, `logo-horizontal-light.svg` for dark ones
+- `logo-mark.svg` for the symbol alone
+- `logo.png` (512px square) for social profiles
+- `favicon.svg`, `favicon-48.png`, `apple-touch-icon.png`, `og-image.png` for browsers and link previews
