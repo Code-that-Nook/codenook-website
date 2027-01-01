@@ -21,6 +21,7 @@ build/
 .vscode/
 .env
 .env.local
+.cursor/
 
 # Logs
 npm-debug.log*
